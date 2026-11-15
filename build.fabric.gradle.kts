@@ -181,5 +181,10 @@ dependencies {
 	}
 }
 
-
-
+tasks.processResources {
+	if (sc.current.version == "1.20.1") {
+		exclude("datapacks/beautify_no_advancements/data/beautify/advancement/**")
+	} else {
+		exclude("datapacks/beautify_no_advancements/data/beautify/advancements/**")
+	}
+}

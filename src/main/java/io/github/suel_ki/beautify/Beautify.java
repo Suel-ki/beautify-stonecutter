@@ -22,6 +22,7 @@ import net.fabricmc.loader.api.FabricLoader;
 //?} else {
 /*import io.github.suel_ki.beautify.core.init.*;
 import io.github.suel_ki.beautify.particle.ParticleInit;
+import io.github.suel_ki.beautify.platform.neoforge.BeautifyDataPacks;
 import net.neoforged.bus.api.IEventBus;
 import net.neoforged.fml.ModContainer;
 import net.neoforged.fml.common.Mod;
@@ -98,6 +99,7 @@ public class Beautify
 		SoundInit.SOUND_EVENTS.register(bus);
 		ParticleInit.PARTICLE_TYPES.register(bus);
 		CreativeModeTabInit.CREATIVE_MODE_TABS.register(bus);
+		bus.addListener(BeautifyDataPacks::onAddPackFinders);
 		//? if >=1.21.11
 		ComponentInit.DATA_COMPONENT_TYPE.register(bus);
 

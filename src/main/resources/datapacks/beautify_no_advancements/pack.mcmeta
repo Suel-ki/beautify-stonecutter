@@ -1,0 +1,12 @@
+{
+  "pack": {
+    "description": "Disable Beautify Advancements",
+    "pack_format": 15,
+    "supported_formats": {
+      "min_inclusive": 15,
+      "max_inclusive": 81
+    },
+    "min_format": 15,
+    "max_format": 999
+  }
+}
