@@ -2,6 +2,7 @@
   "itemGroup.beautify.group": "Embelezar",
   "block.beautify.rope": "Corda",
   "block.beautify.hanging_pot": "Vaso Pendurado",
+  "block.beautify.multi_flower_pot": "Aglomerado de Vasos de Flor",
   "block.beautify.bookstack": "Pilha de Livros",
   "block.beautify.oak_picture_frame": "Porta-Retrato de Carvalho",
   "block.beautify.birch_picture_frame": "Porta-Retrato de Bétula",
@@ -83,6 +84,7 @@
   "tooltip.beautify.hanging_pot.1": "Pode ser colocado pendurado em blocos, Cordas ou no chão como sempre.",
   "tooltip.beautify.hanging_pot.2": "Clique o Botão Direito para envasar plantas.",
   "tooltip.beautify.hanging_pot.3": "Clique o Botão Direito com Farinha de Osso pra crescer mais a planta. Corte com a Tesoura para diminuí-la e receber a planta.",
+  "tooltip.beautify.multi_flower_pot": "Clique o Botão Direito com um Vaso de Flor para adicionar outro pote (máx. 4).",
   "tooltip.beautify.lamp.1": "Pode ser colocado pendurado ou parado como Lanternas.",
   "tooltip.beautify.lamp.2": "Clique o Botão Direito para ligar/desligar.",
   "tooltip.beautify.candelabra.1": "Pode ser colocado pendurado ou parado como Lanternas.",
@@ -116,6 +118,7 @@
   "config.jade.plugin_beautify.lamp_jar.glowstone_dust": "Quantidade de Pó de Pedra-Brilhante",
   "config.jade.plugin_beautify.trellis.pot_plant": "Mostrar planta plantável",
   "config.jade.plugin_beautify.hanging_pot.pot_flower": "Mostrar planta plantável",
+  "config.jade.plugin_beautify.multi_flower_pot.plants": "Mostrar planta plantável",
   "text.autoconfig.beautify.title": "Embelezar",
   "text.autoconfig.beautify.option.blinds": "Persianas",
   "text.autoconfig.beautify.option.blinds.searchRadius": "Raio de Procura",
@@ -124,5 +127,9 @@
   "text.autoconfig.beautify.option.houses.botanistSpawnWeight": "Peso de Geração do Botânico",
   "text.autoconfig.beautify.option.blinds.searchRadius.@Tooltip": "Procura X-Blocos(x = Raio de Procura) Para baixo e X/2 para os lados da Persiana clicada para outros e abre/fecha elas também.",
   "text.autoconfig.beautify.option.blinds.opensFromRoot.@Tooltip": "Abre Persianas da Persiana mais ao topo se habilitado.",
+  "text.autoconfig.beautify.option.blinds.redstone": "Controle de Redstone",
+  "text.autoconfig.beautify.option.blinds.redstone.@Tooltip": "Persianas caem quando ligadas e se enrolam quando desligadas.",
+  "text.autoconfig.beautify.option.blinds.interactWhenPowered": "Interagir Enquanto Ligada",
+  "text.autoconfig.beautify.option.blinds.interactWhenPowered.@Tooltip": "Permite clicar com o Botão Direito as persianas enquanto estiverem ligadas.",
   "text.autoconfig.beautify.option.houses.botanistSpawnWeight.@Tooltip": "Define a chance de uma Casa do Aldeão Botânico dentro de uma Vila."
 }
