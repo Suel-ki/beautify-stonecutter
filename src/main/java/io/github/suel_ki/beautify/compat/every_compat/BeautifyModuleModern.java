@@ -46,6 +46,7 @@ public class BeautifyModuleModern extends EveryCompatModule {
                 .addTag(BlockTags.CLIMBABLE, Registries.BLOCK)
                 .setTab(tab)
                 .defaultRecipe()
+                .copyParentDrop()
                 .excludedWoodTypes()
                 .includeModelsBlock(true, modRes("block/oak_trellis"))
                 .addCustomItem((type, block, properties) -> TooltipBlockItems.create(block, properties))

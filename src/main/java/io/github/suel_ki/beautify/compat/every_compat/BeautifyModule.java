@@ -47,6 +47,7 @@ public class BeautifyModule extends EveryCompatModule {
                 .addTag(BlockTags.CLIMBABLE, Registries.BLOCK)
                 .setTabKey(tab)
                 .defaultRecipe()
+                .copyParentDrop()
                 //REASON: take a look at their //TEXTURES, you'll see why.
                 //? if >=1.21.1
                 .excludedWoodTypes()
