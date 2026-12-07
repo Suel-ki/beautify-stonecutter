@@ -1,0 +1,137 @@
+{
+	"credit": "Made with Blockbench",
+	"textures": {
+		"wood": "minecraft:block/birch_log",
+		"particle": "#wood",
+		"plant0": "beautify:block/trellis_sunflower_back",
+		"plant1": "beautify:block/trellis_sunflower_front"
+	},
+	"render_type": "cutout",
+	"elements": [
+		{
+			"from": [0.25, 0, 2.5],
+			"to": [1.25, 16, 4.5],
+			"faces": {
+				"north": {"uv": [3, 16, 4, 0], "texture": "#wood"},
+				"east": {"uv": [3, 16, 5, 0], "texture": "#wood"},
+				"south": {"uv": [3, 16, 4, 0], "texture": "#wood"},
+				"west": {"uv": [3, 0, 5, 16], "texture": "#wood"},
+				"up": {"uv": [3, 0, 4, 2], "texture": "#wood"},
+				"down": {"uv": [3, 0, 4, 2], "texture": "#wood"}
+			}
+		},
+		{
+			"from": [0.25, 0, 11.5],
+			"to": [1.25, 16, 13.5],
+			"faces": {
+				"north": {"uv": [1, 0, 2, 16], "texture": "#wood"},
+				"east": {"uv": [1, 0, 3, 16], "texture": "#wood"},
+				"south": {"uv": [1, 0, 2, 16], "texture": "#wood"},
+				"west": {"uv": [1, 0, 3, 16], "texture": "#wood"},
+				"up": {"uv": [1, 0, 2, 2], "texture": "#wood"},
+				"down": {"uv": [1, 0, 2, 2], "texture": "#wood"}
+			}
+		},
+		{
+			"from": [0.25, 0, 7],
+			"to": [1.25, 16, 9],
+			"faces": {
+				"north": {"uv": [13, 16, 14, 0], "texture": "#wood"},
+				"east": {"uv": [13, 16, 15, 0], "texture": "#wood"},
+				"south": {"uv": [13, 16, 14, 0], "texture": "#wood"},
+				"west": {"uv": [13, 16, 15, 0], "texture": "#wood"},
+				"up": {"uv": [13, 2, 14, 0], "texture": "#wood"},
+				"down": {"uv": [13, 2, 14, 0], "texture": "#wood"}
+			}
+		},
+		{
+			"from": [0, 11.5, 0],
+			"to": [1, 13.5, 16],
+			"faces": {
+				"north": {"uv": [12, 0, 13, 2], "rotation": 180, "texture": "#wood"},
+				"east": {"uv": [12, 0, 14, 16], "rotation": 270, "texture": "#wood"},
+				"south": {"uv": [12, 0, 13, 2], "texture": "#wood"},
+				"west": {"uv": [12, 0, 14, 16], "rotation": 90, "texture": "#wood"},
+				"up": {"uv": [12, 0, 13, 16], "rotation": 180, "texture": "#wood"},
+				"down": {"uv": [12, 0, 13, 16], "texture": "#wood"}
+			}
+		},
+		{
+			"from": [0, 2.5, 0],
+			"to": [1, 4.5, 16],
+			"faces": {
+				"north": {"uv": [7, 0, 8, 2], "rotation": 180, "texture": "#wood"},
+				"east": {"uv": [7, 0, 9, 16], "rotation": 270, "texture": "#wood"},
+				"south": {"uv": [7, 0, 8, 2], "texture": "#wood"},
+				"west": {"uv": [7, 0, 9, 16], "rotation": 90, "texture": "#wood"},
+				"up": {"uv": [7, 0, 8, 16], "rotation": 180, "texture": "#wood"},
+				"down": {"uv": [7, 0, 8, 16], "texture": "#wood"}
+			}
+		},
+		{
+			"from": [0, 7, 0],
+			"to": [1, 9, 16],
+			"faces": {
+				"north": {"uv": [2, 0, 3, 2], "rotation": 180, "texture": "#wood"},
+				"east": {"uv": [2, 0, 4, 16], "rotation": 270, "texture": "#wood"},
+				"south": {"uv": [2, 0, 3, 2], "texture": "#wood"},
+				"west": {"uv": [2, 0, 4, 16], "rotation": 90, "texture": "#wood"},
+				"up": {"uv": [2, 0, 3, 16], "rotation": 180, "texture": "#wood"},
+				"down": {"uv": [2, 0, 3, 16], "texture": "#wood"}
+			}
+		},
+		{
+			"from": [0.5, 0, 0],
+			"to": [0.5, 16, 16],
+			"faces": {
+				"north": {"uv": [0, 0, 0, 16], "texture": "#plant0"},
+				"east": {"uv": [0, 0, 16, 16], "texture": "#plant0"},
+				"south": {"uv": [0, 0, 0, 16], "texture": "#plant0"},
+				"west": {"uv": [16, 0, 0, 16], "texture": "#plant0"},
+				"up": {"uv": [0, 0, 0, 16], "texture": "#plant0"},
+				"down": {"uv": [0, 0, 0, 16], "texture": "#plant0"}
+			}
+		},
+		{
+			"from": [1.75, 0, 0],
+			"to": [1.75, 16, 16],
+			"faces": {
+				"north": {"uv": [0, 0, 0, 16], "texture": "#plant0"},
+				"east": {"uv": [16, 0, 0, 16], "texture": "#plant0"},
+				"south": {"uv": [0, 0, 0, 16], "texture": "#plant0"},
+				"west": {"uv": [16, 0, 0, 16], "texture": "#plant0"},
+				"up": {"uv": [0, 0, 0, 16], "texture": "#plant0"},
+				"down": {"uv": [0, 0, 0, 16], "texture": "#plant0"}
+			}
+		},
+		{
+			"from": [2, 0, 0],
+			"to": [2, 16, 16],
+			"faces": {
+				"north": {"uv": [0, 0, 0, 16], "texture": "#plant1"},
+				"east": {"uv": [0, 0, 16, 16], "texture": "#plant1"},
+				"south": {"uv": [0, 0, 0, 16], "texture": "#plant1"},
+				"west": {"uv": [16, 0, 0, 16], "texture": "#plant1"},
+				"up": {"uv": [0, 0, 0, 16], "texture": "#plant1"},
+				"down": {"uv": [0, 0, 0, 16], "texture": "#plant1"}
+			}
+		}
+	],
+	"groups": [
+		{
+			"name": "group",
+			"origin": [0, 0, 0],
+			"color": 0,
+			"children": [0, 1, 2]
+		},
+		{
+			"name": "group",
+			"origin": [0, 0, 0],
+			"color": 0,
+			"children": [3, 4, 5]
+		},
+		6,
+		7,
+		8
+	]
+}
