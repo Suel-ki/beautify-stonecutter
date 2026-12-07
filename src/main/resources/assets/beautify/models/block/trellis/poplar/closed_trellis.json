@@ -1,7 +1,7 @@
 {
 	"parent": "beautify:block/trellis/base/closed_trellis_a",
 	"textures": {
-		"wood": "block/pale_oak_log"
+		"wood": "minecraft:block/poplar_log"
 	},
 	"render_type": "cutout"
 }
