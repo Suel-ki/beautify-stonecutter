@@ -1,0 +1,12 @@
+{
+  "gives": {
+    "count": 3,
+    "id": "minecraft:hanging_roots"
+  },
+  "max_uses": 10,
+  "reputation_discount": 0.02,
+  "wants": {
+    "id": "minecraft:emerald"
+  },
+  "xp": 7
+}

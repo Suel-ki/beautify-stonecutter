@@ -1,0 +1,13 @@
+{
+  "gives": {
+    "count": 3,
+    "id": "minecraft:big_dripleaf"
+  },
+  "max_uses": 9,
+  "reputation_discount": 0.02,
+  "wants": {
+    "count": 4,
+    "id": "minecraft:emerald"
+  },
+  "xp": 6
+}

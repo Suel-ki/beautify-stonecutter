@@ -31,7 +31,7 @@ import net.minecraft.world.item.Items;
 import net.minecraft.world.item.Item;
 
 public class TradesInit {
-	private static final Item[] TRELLIS_ITEMS = {ItemInitFabric.OAK_TRELLIS_ITEM, ItemInitFabric.SPRUCE_TRELLIS_ITEM, ItemInitFabric.BIRCH_TRELLIS_ITEM, ItemInitFabric.JUNGLE_TRELLIS_ITEM, ItemInitFabric.ACACIA_TRELLIS_ITEM, ItemInitFabric.DARK_OAK_TRELLIS_ITEM, ItemInitFabric.MANGROVE_TRELLIS_ITEM, ItemInitFabric.CRIMSON_TRELLIS_ITEM, ItemInitFabric.CHERRY_TRELLIS_ITEM, ItemInitFabric.WARPED_TRELLIS_ITEM};
+	private static final Item[] TRELLIS_ITEMS = {ItemInitFabric.OAK_TRELLIS_ITEM, ItemInitFabric.SPRUCE_TRELLIS_ITEM, ItemInitFabric.BIRCH_TRELLIS_ITEM, ItemInitFabric.JUNGLE_TRELLIS_ITEM, ItemInitFabric.ACACIA_TRELLIS_ITEM, ItemInitFabric.DARK_OAK_TRELLIS_ITEM, ItemInitFabric.MANGROVE_TRELLIS_ITEM, ItemInitFabric.CRIMSON_TRELLIS_ITEM, ItemInitFabric.CHERRY_TRELLIS_ITEM, ItemInitFabric.WARPED_TRELLIS_ITEM, ItemInitFabric.BAMBOO_TRELLIS_ITEM, ItemInitFabric.PALE_OAK_TRELLIS_ITEM};
 
     public static void addCustomTrades() {
         // lvl1
@@ -94,7 +94,7 @@ import net.minecraft.world.item.trading.MerchantOffer;
 import net.minecraft.world.item.Item;
 
 public class TradesInit {
-	private static final Item[] TRELLIS_ITEMS = {ItemInitFabric.OAK_TRELLIS_ITEM, ItemInitFabric.SPRUCE_TRELLIS_ITEM, ItemInitFabric.BIRCH_TRELLIS_ITEM, ItemInitFabric.JUNGLE_TRELLIS_ITEM, ItemInitFabric.ACACIA_TRELLIS_ITEM, ItemInitFabric.DARK_OAK_TRELLIS_ITEM, ItemInitFabric.MANGROVE_TRELLIS_ITEM, ItemInitFabric.CRIMSON_TRELLIS_ITEM, ItemInitFabric.CHERRY_TRELLIS_ITEM, ItemInitFabric.WARPED_TRELLIS_ITEM};
+	private static final Item[] TRELLIS_ITEMS = {ItemInitFabric.OAK_TRELLIS_ITEM, ItemInitFabric.SPRUCE_TRELLIS_ITEM, ItemInitFabric.BIRCH_TRELLIS_ITEM, ItemInitFabric.JUNGLE_TRELLIS_ITEM, ItemInitFabric.ACACIA_TRELLIS_ITEM, ItemInitFabric.DARK_OAK_TRELLIS_ITEM, ItemInitFabric.MANGROVE_TRELLIS_ITEM, ItemInitFabric.CRIMSON_TRELLIS_ITEM, ItemInitFabric.CHERRY_TRELLIS_ITEM, ItemInitFabric.WARPED_TRELLIS_ITEM, ItemInitFabric.BAMBOO_TRELLIS_ITEM};
 
     public static void addCustomTrades() {
         // lvl1
@@ -252,7 +252,7 @@ import net.neoforged.neoforge.registries.DeferredItem;
 
 @EventBusSubscriber(modid = Beautify.MODID)
 public class TradesInit {
-	private static final List<DeferredItem<BlockItem>> TRELLIS_ITEMS = List.of(ItemInitNeoForge.OAK_TRELLIS_ITEM, ItemInitNeoForge.SPRUCE_TRELLIS_ITEM, ItemInitNeoForge.BIRCH_TRELLIS_ITEM, ItemInitNeoForge.JUNGLE_TRELLIS_ITEM, ItemInitNeoForge.ACACIA_TRELLIS_ITEM, ItemInitNeoForge.DARK_OAK_TRELLIS_ITEM, ItemInitNeoForge.MANGROVE_TRELLIS_ITEM, ItemInitNeoForge.CRIMSON_TRELLIS_ITEM, ItemInitNeoForge.CHERRY_TRELLIS_ITEM, ItemInitNeoForge.WARPED_TRELLIS_ITEM);
+	private static final List<DeferredItem<BlockItem>> TRELLIS_ITEMS = List.of(ItemInitNeoForge.OAK_TRELLIS_ITEM, ItemInitNeoForge.SPRUCE_TRELLIS_ITEM, ItemInitNeoForge.BIRCH_TRELLIS_ITEM, ItemInitNeoForge.JUNGLE_TRELLIS_ITEM, ItemInitNeoForge.ACACIA_TRELLIS_ITEM, ItemInitNeoForge.DARK_OAK_TRELLIS_ITEM, ItemInitNeoForge.MANGROVE_TRELLIS_ITEM, ItemInitNeoForge.CRIMSON_TRELLIS_ITEM, ItemInitNeoForge.CHERRY_TRELLIS_ITEM, ItemInitNeoForge.WARPED_TRELLIS_ITEM, ItemInitNeoForge.BAMBOO_TRELLIS_ITEM, ItemInitNeoForge.PALE_OAK_TRELLIS_ITEM);
 
     @SubscribeEvent
     public static void addCustomTrades(VillagerTradesEvent event) {
@@ -393,7 +393,7 @@ import net.neoforged.neoforge.registries.DeferredItem;
 
 @EventBusSubscriber(modid = Beautify.MODID)
 public class TradesInit {
-	private static final List<DeferredItem<BlockItem>> TRELLIS_ITEMS = List.of(ItemInitNeoForge.OAK_TRELLIS_ITEM, ItemInitNeoForge.SPRUCE_TRELLIS_ITEM, ItemInitNeoForge.BIRCH_TRELLIS_ITEM, ItemInitNeoForge.JUNGLE_TRELLIS_ITEM, ItemInitNeoForge.ACACIA_TRELLIS_ITEM, ItemInitNeoForge.DARK_OAK_TRELLIS_ITEM, ItemInitNeoForge.MANGROVE_TRELLIS_ITEM, ItemInitNeoForge.CRIMSON_TRELLIS_ITEM, ItemInitNeoForge.CHERRY_TRELLIS_ITEM, ItemInitNeoForge.WARPED_TRELLIS_ITEM);
+	private static final List<DeferredItem<BlockItem>> TRELLIS_ITEMS = List.of(ItemInitNeoForge.OAK_TRELLIS_ITEM, ItemInitNeoForge.SPRUCE_TRELLIS_ITEM, ItemInitNeoForge.BIRCH_TRELLIS_ITEM, ItemInitNeoForge.JUNGLE_TRELLIS_ITEM, ItemInitNeoForge.ACACIA_TRELLIS_ITEM, ItemInitNeoForge.DARK_OAK_TRELLIS_ITEM, ItemInitNeoForge.MANGROVE_TRELLIS_ITEM, ItemInitNeoForge.CRIMSON_TRELLIS_ITEM, ItemInitNeoForge.CHERRY_TRELLIS_ITEM, ItemInitNeoForge.WARPED_TRELLIS_ITEM, ItemInitNeoForge.BAMBOO_TRELLIS_ITEM);
 
     @SubscribeEvent
     public static void addCustomTrades(VillagerTradesEvent event) {
