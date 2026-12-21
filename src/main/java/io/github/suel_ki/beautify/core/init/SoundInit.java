@@ -5,7 +5,13 @@ import io.github.suel_ki.beautify.Beautify;
 import net.minecraft.core.Registry;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.sounds.SoundEvent;
+//? if >=26.4.1 {
+//import net.minecraft.core.registries.Registries;
+//import net.minecraft.resources.ResourceKey;
+//import net.minecraft.world.level.block.sounds.BlockSoundSet;
+//?} else {
 import net.minecraft.world.level.block.SoundType;
+//?}
 
 public class SoundInit {
 
@@ -17,8 +23,12 @@ public class SoundInit {
 	public static final SoundEvent BOOKSTACK_HIT = registerSoundEvent("block.bookstack_hit");
 	public static final SoundEvent BOOKSTACK_FALL = registerSoundEvent("block.bookstack_fall");
 
+	//? if >=26.4.1 {
+	//public static final ResourceKey<BlockSoundSet> BOOKSTACK_SOUNDS = ResourceKey.create(Registries.BLOCK_SOUND_SET, Beautify.id("bookstack"));
+	//?} else {
 	public static final SoundType BOOKSTACK_SOUNDS = new SoundType(1f, 1f, SoundInit.BOOKSTACK_BREAK,
 			SoundInit.BOOKSTACK_STEP, SoundInit.BOOKSTACK_PLACE, SoundInit.BOOKSTACK_HIT, SoundInit.BOOKSTACK_FALL);
+	//?}
 
 	//BLINDS
 	public static final SoundEvent BLINDS_OPEN = registerSoundEvent("block.blinds_open");
@@ -40,7 +50,13 @@ public class SoundInit {
 import io.github.suel_ki.beautify.Beautify;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.sounds.SoundEvent;
+//? if >=26.4.1 {
+import net.minecraft.core.registries.Registries;
+import net.minecraft.resources.ResourceKey;
+import net.minecraft.world.level.block.sounds.BlockSoundSet;
+//?} else {
 import net.neoforged.neoforge.common.util.DeferredSoundType;
+//?}
 import net.neoforged.neoforge.registries.DeferredRegister;
 
 import java.util.function.Supplier;
@@ -57,8 +73,12 @@ public class SoundInit {
     public static final Supplier<SoundEvent> BOOKSTACK_PLACE = registerSoundEvent("block.bookstack_place");
     public static final Supplier<SoundEvent> BOOKSTACK_HIT = registerSoundEvent("block.bookstack_hit");
     public static final Supplier<SoundEvent> BOOKSTACK_FALL = registerSoundEvent("block.bookstack_fall");
+    //? if >=26.4.1 {
+    public static final ResourceKey<BlockSoundSet> BOOKSTACK_SOUNDS = ResourceKey.create(Registries.BLOCK_SOUND_SET, Beautify.id("bookstack"));
+    //?} else {
     public static final DeferredSoundType BOOKSTACK_SOUNDS = new DeferredSoundType(1f, 1f, SoundInit.BOOKSTACK_BREAK,
             SoundInit.BOOKSTACK_STEP, SoundInit.BOOKSTACK_PLACE, SoundInit.BOOKSTACK_HIT, SoundInit.BOOKSTACK_FALL);
+    //?}
 
     //BLINDS
     public static final Supplier<SoundEvent> BLINDS_OPEN = registerSoundEvent("block.blinds_open");

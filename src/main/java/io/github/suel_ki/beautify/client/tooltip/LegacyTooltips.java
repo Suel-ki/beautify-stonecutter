@@ -6,10 +6,7 @@ import net.minecraft.network.chat.Component;
 
 import java.util.List;
 
-public final class LegacyTooltips {
-
-    private LegacyTooltips() {
-    }
+public class LegacyTooltips {
 
     public static void shiftOnly(List<Component> lines, String... keys) {
         if (!ClientKeys.hasShiftDown()) {

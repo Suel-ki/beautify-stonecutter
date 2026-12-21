@@ -1,12 +1,13 @@
 package io.github.suel_ki.beautify.common.block;
 
-import io.github.suel_ki.beautify.client.tooltip.LegacyTooltips;
+//? if <1.21.11 {
+//import io.github.suel_ki.beautify.client.tooltip.LegacyTooltips;
+//import net.minecraft.network.chat.Component;
+//import java.util.List;
+//?}
 
-
-import com.mojang.serialization.Codec;
 import io.github.suel_ki.beautify.particle.ParticleInit;
 import net.minecraft.core.BlockPos;
-import net.minecraft.network.chat.Component;
 import net.minecraft.sounds.SoundEvents;
 import net.minecraft.sounds.SoundSource;
 import net.minecraft.util.RandomSource;
@@ -23,8 +24,6 @@ import net.minecraft.world.level.block.state.StateDefinition;
 import net.minecraft.world.level.block.state.properties.IntegerProperty;
 import net.minecraft.world.phys.BlockHitResult;
 
-import java.util.List;
-
 //? if fabric {
 import net.fabricmc.api.EnvType;
 import net.fabricmc.api.Environment;
@@ -35,8 +34,6 @@ import io.github.suel_ki.beautify.client.tooltip.TooltipLore;
 import io.github.suel_ki.beautify.common.tooltip.BlockTooltip;
 import io.github.suel_ki.beautify.core.init.ComponentInit;
 import net.minecraft.core.component.DataComponentType;
-import net.minecraft.network.RegistryFriendlyByteBuf;
-import net.minecraft.network.codec.StreamCodec;
 //?}
 
 //? if >=1.21.1 && <1.21.11 {

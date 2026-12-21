@@ -14,6 +14,7 @@ import io.github.suel_ki.beautify.common.block.Blinds;
 import io.github.suel_ki.beautify.common.block.PictureFrame;
 import io.github.suel_ki.beautify.common.block.Trellis;
 import io.github.suel_ki.beautify.common.block.Rope;
+import io.github.suel_ki.beautify.util.BlockSound;
 //? if >=1.20.1 {
 import io.github.suel_ki.beautify.common.block.MultiFlowerPotBlock;
 import io.github.suel_ki.beautify.common.block.entity.MultiFlowerPotBlockEntity;
@@ -37,7 +38,6 @@ import net.minecraft.core.registries.Registries;
 import net.minecraft.resources.ResourceKey;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.Blocks;
-import net.minecraft.world.level.block.SoundType;
 import net.minecraft.world.level.block.state.BlockBehaviour;
 import net.minecraft.world.level.material.MapColor;
 import net.minecraft.world.level.material.PushReaction;
@@ -49,12 +49,12 @@ public class BlockInit {
     // BLOCKS
     public static final BookStack BOOKSTACK = register("bookstack",
             BookStack::new, BlockBehaviour.Properties.of().mapColor(MapColor.NONE)
-                    .strength(0.2F, 0.2F).sound(SoundInit.BOOKSTACK_SOUNDS).noOcclusion());
+                    .strength(0.2F, 0.2F).sound(BlockSound.BOOKSTACK.vanilla()).noOcclusion());
 
     //? if >=1.20.1 {
     public static final MultiFlowerPotBlock MULTI_FLOWER_POT = register("multi_flower_pot",
             MultiFlowerPotBlock::new, BlockBehaviour.Properties.of().mapColor(MapColor.STONE)
-                    .strength(0.1F).sound(SoundType.STONE).noOcclusion());
+                    .strength(0.1F).sound(BlockSound.STONE.vanilla()).noOcclusion());
 
     //? if <1.21.11 {
     /*public static final BlockEntityType<MultiFlowerPotBlockEntity> MULTI_FLOWER_POT_BE = Registry.register(
@@ -70,7 +70,7 @@ public class BlockInit {
 
     public static final Rope ROPE = register("rope",
             Rope::new, BlockBehaviour.Properties.of().mapColor(MapColor.NONE)
-                    .strength(0.2F, 0.2F).sound(SoundType.WOOL)
+                    .strength(0.2F, 0.2F).sound(BlockSound.WOOL.vanilla())
                     //? if >=26.3 {
                     .pushReaction(PushReaction.POPPED).noOcclusion());
                     //?} else if >=1.21.11 {
@@ -81,7 +81,7 @@ public class BlockInit {
 
     public static final HangingPot HANGING_POT = register("hanging_pot",
             HangingPot::new, BlockBehaviour.Properties.of().mapColor(MapColor.TERRACOTTA_BROWN)
-                    .noOcclusion().strength(0.1f, 0.1f).sound(SoundType.STONE).lightLevel((state) -> {
+                    .noOcclusion().strength(0.1f, 0.1f).sound(BlockSound.STONE.vanilla()).lightLevel((state) -> {
                         if (state.getValue(HangingPot.POTFLOWER) == 15) {
                             return 7;
                         } else if (state.getValue(HangingPot.POTFLOWER) == 22) {
@@ -125,7 +125,7 @@ public class BlockInit {
     // lamps
     public static final LampLightBulb LAMP_LIGHT_BULB = register("lamp_light_bulb",
             LampLightBulb::new, BlockBehaviour.Properties.of().mapColor(MapColor.METAL).noOcclusion()
-                    .strength(0.2f, 0.2f).sound(SoundType.LANTERN).lightLevel((state) -> {
+                    .strength(0.2f, 0.2f).sound(BlockSound.LANTERN.vanilla()).lightLevel((state) -> {
                         if (state.getValue(LampLightBulb.ON)) {
                             return 14;
                         } else {
@@ -135,7 +135,7 @@ public class BlockInit {
 
     public static final LampBamboo LAMP_BAMBOO = register("lamp_bamboo",
             LampBamboo::new, BlockBehaviour.Properties.of().mapColor(MapColor.WOOD).noOcclusion()
-                    .strength(0.1f, 0.1f).sound(SoundType.SCAFFOLDING).lightLevel((state) -> {
+                    .strength(0.1f, 0.1f).sound(BlockSound.SCAFFOLDING.vanilla()).lightLevel((state) -> {
                         if (state.getValue(LampBamboo.ON)) {
                             return 14;
                         } else {
@@ -145,7 +145,7 @@ public class BlockInit {
 
     public static final LampJar LAMP_JAR = register("lamp_jar",
             LampJar::new, BlockBehaviour.Properties.of().mapColor(MapColor.NONE).noOcclusion()
-                    .strength(0.05f, 0.05f).sound(SoundType.GLASS).lightLevel((state) -> {
+                    .strength(0.05f, 0.05f).sound(BlockSound.GLASS.vanilla()).lightLevel((state) -> {
                         final int fill = state.getValue(LampJar.FILL_LEVEL);
                         return switch (fill) {
                             case 5 -> 8;
@@ -192,96 +192,96 @@ public class BlockInit {
 
     // blinds
     public static final Blinds SPRUCE_BLINDS = registerBlinds(
-            "spruce_blinds", MapColor.WOOD, SoundType.WOOD);
+            "spruce_blinds", MapColor.WOOD, BlockSound.WOOD);
 
     public static final Blinds DARK_OAK_BLINDS = registerBlinds(
-            "dark_oak_blinds", MapColor.WOOD, SoundType.WOOD);
+            "dark_oak_blinds", MapColor.WOOD, BlockSound.WOOD);
 
     public static final Blinds CRIMSON_BLINDS = registerBlinds(
-            "crimson_blinds", MapColor.WOOD, SoundType.WOOD, false);
+            "crimson_blinds", MapColor.WOOD, BlockSound.WOOD, false);
 
     public static final Blinds CHERRY_BLINDS = registerBlinds(
-            "cherry_blinds", MapColor.WOOD, SoundType.WOOD);
+            "cherry_blinds", MapColor.WOOD, BlockSound.WOOD);
 
     public static final Blinds ACACIA_BLINDS = registerBlinds(
-            "acacia_blinds", MapColor.WOOD, SoundType.WOOD);
+            "acacia_blinds", MapColor.WOOD, BlockSound.WOOD);
 
     public static final Blinds JUNGLE_BLINDS = registerBlinds(
-            "jungle_blinds", MapColor.WOOD, SoundType.WOOD);
+            "jungle_blinds", MapColor.WOOD, BlockSound.WOOD);
 
     public static final Blinds OAK_BLINDS = registerBlinds(
-            "oak_blinds", MapColor.WOOD, SoundType.WOOD);
+            "oak_blinds", MapColor.WOOD, BlockSound.WOOD);
 
     public static final Blinds BIRCH_BLINDS = registerBlinds(
-            "birch_blinds", MapColor.WOOD, SoundType.WOOD);
+            "birch_blinds", MapColor.WOOD, BlockSound.WOOD);
 
     public static final Blinds WARPED_BLINDS = registerBlinds(
-            "warped_blinds", MapColor.WOOD, SoundType.WOOD, false);
+            "warped_blinds", MapColor.WOOD, BlockSound.WOOD, false);
 
     public static final Blinds MANGROVE_BLINDS = registerBlinds(
-            "mangrove_blinds", MapColor.WOOD, SoundType.WOOD);
+            "mangrove_blinds", MapColor.WOOD, BlockSound.WOOD);
 
     public static final Blinds BAMBOO_BLINDS = registerBlinds(
-            "bamboo_blinds", MapColor.WOOD, SoundType.WOOD);
+            "bamboo_blinds", MapColor.WOOD, BlockSound.WOOD);
 
     //? if >=1.21.11 {
     public static final Blinds PALE_OAK_BLINDS = registerBlinds(
-            "pale_oak_blinds", MapColor.WOOD, SoundType.WOOD);
+            "pale_oak_blinds", MapColor.WOOD, BlockSound.WOOD);
     //?}
 
     //? if >=26.3 {
     public static final Blinds POPLAR_BLINDS = registerBlinds(
-            "poplar_blinds", MapColor.WOOD, SoundType.WOOD);
+            "poplar_blinds", MapColor.WOOD, BlockSound.WOOD);
     //?}
 
     public static final Blinds IRON_BLINDS = registerBlinds(
-            "iron_blinds", MapColor.METAL, SoundType.CHAIN, false);
+            "iron_blinds", MapColor.METAL, BlockSound.CHAIN, false);
 
     // picture frames
     public static final PictureFrame SPRUCE_PICTURE_FRAME = registerPictureFrame(
-            "spruce_picture_frame", MapColor.WOOD, SoundType.WOOD);
+            "spruce_picture_frame", MapColor.WOOD, BlockSound.WOOD);
 
     public static final PictureFrame DARK_OAK_PICTURE_FRAME = registerPictureFrame(
-            "dark_oak_picture_frame", MapColor.WOOD, SoundType.WOOD);
+            "dark_oak_picture_frame", MapColor.WOOD, BlockSound.WOOD);
 
     public static final PictureFrame CRIMSON_PICTURE_FRAME = registerPictureFrame(
-            "crimson_picture_frame", MapColor.WOOD, SoundType.WOOD, false);
+            "crimson_picture_frame", MapColor.WOOD, BlockSound.WOOD, false);
 
     public static final PictureFrame CHERRY_PICTURE_FRAME = registerPictureFrame(
-            "cherry_picture_frame", MapColor.WOOD, SoundType.WOOD);
+            "cherry_picture_frame", MapColor.WOOD, BlockSound.WOOD);
 
     public static final PictureFrame ACACIA_PICTURE_FRAME = registerPictureFrame(
-            "acacia_picture_frame", MapColor.WOOD, SoundType.WOOD);
+            "acacia_picture_frame", MapColor.WOOD, BlockSound.WOOD);
 
     public static final PictureFrame JUNGLE_PICTURE_FRAME = registerPictureFrame(
-            "jungle_picture_frame", MapColor.WOOD, SoundType.WOOD);
+            "jungle_picture_frame", MapColor.WOOD, BlockSound.WOOD);
 
     public static final PictureFrame OAK_PICTURE_FRAME = registerPictureFrame(
-            "oak_picture_frame", MapColor.WOOD, SoundType.WOOD);
+            "oak_picture_frame", MapColor.WOOD, BlockSound.WOOD);
 
     public static final PictureFrame BIRCH_PICTURE_FRAME = registerPictureFrame(
-            "birch_picture_frame", MapColor.WOOD, SoundType.WOOD);
+            "birch_picture_frame", MapColor.WOOD, BlockSound.WOOD);
 
     public static final PictureFrame WARPED_PICTURE_FRAME = registerPictureFrame(
-            "warped_picture_frame", MapColor.WOOD, SoundType.WOOD, false);
+            "warped_picture_frame", MapColor.WOOD, BlockSound.WOOD, false);
 
     public static final PictureFrame MANGROVE_PICTURE_FRAME = registerPictureFrame(
-            "mangrove_picture_frame", MapColor.WOOD, SoundType.WOOD);
+            "mangrove_picture_frame", MapColor.WOOD, BlockSound.WOOD);
 
     public static final PictureFrame QUARTZ_PICTURE_FRAME = registerPictureFrame(
-            "quartz_picture_frame", MapColor.QUARTZ, SoundType.STONE);
+            "quartz_picture_frame", MapColor.QUARTZ, BlockSound.STONE);
 
     public static final PictureFrame BAMBOO_PICTURE_FRAME = registerPictureFrame(
-            "bamboo_picture_frame", MapColor.WOOD, SoundType.WOOD);
+            "bamboo_picture_frame", MapColor.WOOD, BlockSound.WOOD);
 
     //? if >=1.21.11 {
     public static final PictureFrame PALE_OAK_PICTURE_FRAME = registerPictureFrame(
-            "pale_oak_picture_frame", MapColor.WOOD, SoundType.WOOD);
+            "pale_oak_picture_frame", MapColor.WOOD, BlockSound.WOOD);
     //?}
 
     //? if >=26.3 {
     public static final PictureFrame POPLAR_PICTURE_FRAME = registerPictureFrame(
-            "poplar_picture_frame", MapColor.WOOD, SoundType.WOOD);
+            "poplar_picture_frame", MapColor.WOOD, BlockSound.WOOD);
     //?}
 
     // workbench
@@ -304,7 +304,7 @@ public class BlockInit {
 
     private static LampCandelabra registerLampCandelabra(String name) {
         return register(name, LampCandelabra::new, BlockBehaviour.Properties.of().mapColor(MapColor.METAL).noOcclusion()
-                .strength(0.2f, 0.2f).sound(SoundType.LANTERN).lightLevel((state) -> {
+                .strength(0.2f, 0.2f).sound(BlockSound.LANTERN.vanilla()).lightLevel((state) -> {
                     if (state.getValue(LampCandelabra.ON)) {
                         return 14;
                     } else {
@@ -320,33 +320,33 @@ public class BlockInit {
     private static Trellis registerTrellis(String name, boolean flammable) {
         return register(name, properties -> new Trellis(properties, flammable),
                 BlockBehaviour.Properties.of().mapColor(MapColor.WOOD)
-                .strength(0.3F, 0.3F).sound(SoundType.BAMBOO).noOcclusion());
+                .strength(0.3F, 0.3F).sound(BlockSound.BAMBOO.vanilla()).noOcclusion());
     }
 
-    private static PictureFrame registerPictureFrame(String name, MapColor color, SoundType type) {
+    private static PictureFrame registerPictureFrame(String name, MapColor color, BlockSound type) {
         return registerPictureFrame(name, color, type, true);
     }
 
-    private static PictureFrame registerPictureFrame(String name, MapColor color, SoundType type, boolean flammable) {
+    private static PictureFrame registerPictureFrame(String name, MapColor color, BlockSound type, boolean flammable) {
         return register(name, properties -> new PictureFrame(properties, flammable),
                 BlockBehaviour.Properties.of().mapColor(color).noOcclusion()
                 //? if >=26.3 {
-                .strength(0.1f, 0.1f).sound(type).noOcclusion().pushReaction(PushReaction.POPPED));
+                .strength(0.1f, 0.1f).sound(type.vanilla()).noOcclusion().pushReaction(PushReaction.POPPED));
                 //?} else if >=1.21.11 {
-                //.strength(0.1f, 0.1f).sound(type).noOcclusion().pushReaction(PushReaction.DESTROY));
+                //.strength(0.1f, 0.1f).sound(type.vanilla()).noOcclusion().pushReaction(PushReaction.DESTROY));
                 //?} else {
-                //.strength(0.1f, 0.1f).sound(type).noOcclusion());
+                //.strength(0.1f, 0.1f).sound(type.vanilla()).noOcclusion());
                 //?}
     }
 
-    private static Blinds registerBlinds(String name, MapColor color, SoundType type) {
+    private static Blinds registerBlinds(String name, MapColor color, BlockSound type) {
         return registerBlinds(name, color, type, true);
     }
 
-    private static Blinds registerBlinds(String name, MapColor color, SoundType type, boolean flammable) {
+    private static Blinds registerBlinds(String name, MapColor color, BlockSound type, boolean flammable) {
         return register(name, properties -> new Blinds(properties, flammable),
                 BlockBehaviour.Properties.of().mapColor(color).noOcclusion()
-                .strength(0.4f, 0.4f).sound(type));
+                .strength(0.4f, 0.4f).sound(type.vanilla()));
     }
 
     public static void registerFlammableBlock() {
@@ -372,14 +372,15 @@ import io.github.suel_ki.beautify.common.block.Blinds;
 import io.github.suel_ki.beautify.common.block.PictureFrame;
 import io.github.suel_ki.beautify.common.block.Trellis;
 import io.github.suel_ki.beautify.common.block.Rope;
+import io.github.suel_ki.beautify.util.BlockSound;
 
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.Blocks;
-import net.minecraft.world.level.block.SoundType;
 import net.minecraft.world.level.block.state.BlockBehaviour;
 import net.minecraft.world.level.material.MapColor;
 import net.minecraft.world.level.material.PushReaction;
 import net.neoforged.neoforge.registries.DeferredBlock;
+import net.neoforged.neoforge.registries.DeferredHolder;
 import net.neoforged.neoforge.registries.DeferredRegister;
 //? if >=1.20.1 {
 import io.github.suel_ki.beautify.common.block.MultiFlowerPotBlock;
@@ -403,14 +404,14 @@ public class BlockInit {
     public static final DeferredBlock<BookStack> BOOKSTACK = register("bookstack",
             BookStack::new,
             () -> BlockBehaviour.Properties.of().mapColor(MapColor.NONE)
-                    .strength(0.2F, 0.2F).sound(SoundInit.BOOKSTACK_SOUNDS).noOcclusion());
+                    .strength(0.2F, 0.2F).sound(BlockSound.BOOKSTACK.vanilla()).noOcclusion());
 
 //? if >=1.21.1 {
         public static final DeferredBlock<MultiFlowerPotBlock> MULTI_FLOWER_POT = register("multi_flower_pot",
             MultiFlowerPotBlock::new,
-            () -> BlockBehaviour.Properties.of().mapColor(MapColor.STONE).strength(0.1F).sound(SoundType.STONE).noOcclusion());
+            () -> BlockBehaviour.Properties.of().mapColor(MapColor.STONE).strength(0.1F).sound(BlockSound.STONE.vanilla()).noOcclusion());
 
-    public static final Supplier<BlockEntityType<MultiFlowerPotBlockEntity>> MULTI_FLOWER_POT_BE = BLOCK_ENTITIES.register(
+    public static final DeferredHolder<BlockEntityType<?>, BlockEntityType<MultiFlowerPotBlockEntity>> MULTI_FLOWER_POT_BE = BLOCK_ENTITIES.register(
             "multi_flower_pot",
             //? if <1.21.11
             //() -> BlockEntityType.Builder.of(MultiFlowerPotBlockEntity::new, MULTI_FLOWER_POT.get()).build(null));
@@ -422,15 +423,15 @@ public class BlockInit {
             Rope::new,
             () -> BlockBehaviour.Properties.of().mapColor(MapColor.NONE)
                     //? if >=26.3 {
-                    .strength(0.2F, 0.2F).sound(SoundType.WOOL).pushReaction(PushReaction.POPPED).noOcclusion());
+                    .strength(0.2F, 0.2F).sound(BlockSound.WOOL.vanilla()).pushReaction(PushReaction.POPPED).noOcclusion());
                     //?} else {
-                    //.strength(0.2F, 0.2F).sound(SoundType.WOOL).pushReaction(PushReaction.DESTROY).noOcclusion());
+                    //.strength(0.2F, 0.2F).sound(BlockSound.WOOL.vanilla()).pushReaction(PushReaction.DESTROY).noOcclusion());
                     //?}
 
     public static final DeferredBlock<HangingPot> HANGING_POT = register("hanging_pot",
             HangingPot::new,
             () -> BlockBehaviour.Properties.of().mapColor(MapColor.TERRACOTTA_BROWN)
-                    .noOcclusion().strength(0.1f, 0.1f).sound(SoundType.STONE).lightLevel((state) -> {
+                    .noOcclusion().strength(0.1f, 0.1f).sound(BlockSound.STONE.vanilla()).lightLevel((state) -> {
                         if (state.getValue(HangingPot.POTFLOWER) == 15) {
                             return 7;
                         } else if (state.getValue(HangingPot.POTFLOWER) == 22) {
@@ -475,7 +476,7 @@ public class BlockInit {
     public static final DeferredBlock<LampLightBulb> LAMP_LIGHT_BULB = register("lamp_light_bulb",
             LampLightBulb::new,
             () -> BlockBehaviour.Properties.of().mapColor(MapColor.METAL).noOcclusion()
-                    .strength(0.2f, 0.2f).sound(SoundType.LANTERN).lightLevel((state) -> {
+                    .strength(0.2f, 0.2f).sound(BlockSound.LANTERN.vanilla()).lightLevel((state) -> {
                         if (state.getValue(LampLightBulb.ON)) {
                             return 14;
                         } else {
@@ -486,7 +487,7 @@ public class BlockInit {
     public static final DeferredBlock<LampBamboo> LAMP_BAMBOO = register("lamp_bamboo",
             LampBamboo::new,
             () -> BlockBehaviour.Properties.of().mapColor(MapColor.WOOD).noOcclusion()
-                    .strength(0.1f, 0.1f).sound(SoundType.SCAFFOLDING).lightLevel((state) -> {
+                    .strength(0.1f, 0.1f).sound(BlockSound.SCAFFOLDING.vanilla()).lightLevel((state) -> {
                         if (state.getValue(LampBamboo.ON)) {
                             return 14;
                         } else {
@@ -497,7 +498,7 @@ public class BlockInit {
     public static final DeferredBlock<LampJar> LAMP_JAR = register("lamp_jar",
             LampJar::new,
             () -> BlockBehaviour.Properties.of().mapColor(MapColor.NONE).noOcclusion()
-                    .strength(0.05f, 0.05f).sound(SoundType.GLASS).lightLevel((state) -> {
+                    .strength(0.05f, 0.05f).sound(BlockSound.GLASS.vanilla()).lightLevel((state) -> {
                         final int fill = state.getValue(LampJar.FILL_LEVEL);
                         return switch (fill) {
                             case 5 -> 8;
@@ -544,96 +545,96 @@ public class BlockInit {
 
     // blinds
     public static final DeferredBlock<Blinds> SPRUCE_BLINDS = registerBlinds(
-            "spruce_blinds", MapColor.WOOD, SoundType.WOOD);
+            "spruce_blinds", MapColor.WOOD, BlockSound.WOOD);
 
     public static final DeferredBlock<Blinds> DARK_OAK_BLINDS = registerBlinds(
-            "dark_oak_blinds", MapColor.WOOD, SoundType.WOOD);
+            "dark_oak_blinds", MapColor.WOOD, BlockSound.WOOD);
 
     public static final DeferredBlock<Blinds> CRIMSON_BLINDS = registerBlinds(
-            "crimson_blinds", MapColor.WOOD, SoundType.WOOD, false);
+            "crimson_blinds", MapColor.WOOD, BlockSound.WOOD, false);
 
     public static final DeferredBlock<Blinds> CHERRY_BLINDS = registerBlinds(
-            "cherry_blinds", MapColor.WOOD, SoundType.WOOD);
+            "cherry_blinds", MapColor.WOOD, BlockSound.WOOD);
 
     public static final DeferredBlock<Blinds> ACACIA_BLINDS = registerBlinds(
-            "acacia_blinds", MapColor.WOOD, SoundType.WOOD);
+            "acacia_blinds", MapColor.WOOD, BlockSound.WOOD);
 
     public static final DeferredBlock<Blinds> JUNGLE_BLINDS = registerBlinds(
-            "jungle_blinds", MapColor.WOOD, SoundType.WOOD);
+            "jungle_blinds", MapColor.WOOD, BlockSound.WOOD);
 
     public static final DeferredBlock<Blinds> OAK_BLINDS = registerBlinds(
-            "oak_blinds", MapColor.WOOD, SoundType.WOOD);
+            "oak_blinds", MapColor.WOOD, BlockSound.WOOD);
 
     public static final DeferredBlock<Blinds> BIRCH_BLINDS = registerBlinds(
-            "birch_blinds", MapColor.WOOD, SoundType.WOOD);
+            "birch_blinds", MapColor.WOOD, BlockSound.WOOD);
 
     public static final DeferredBlock<Blinds> WARPED_BLINDS = registerBlinds(
-            "warped_blinds", MapColor.WOOD, SoundType.WOOD, false);
+            "warped_blinds", MapColor.WOOD, BlockSound.WOOD, false);
 
     public static final DeferredBlock<Blinds> MANGROVE_BLINDS = registerBlinds(
-            "mangrove_blinds", MapColor.WOOD, SoundType.WOOD);
+            "mangrove_blinds", MapColor.WOOD, BlockSound.WOOD);
 
     public static final DeferredBlock<Blinds> BAMBOO_BLINDS = registerBlinds(
-            "bamboo_blinds", MapColor.WOOD, SoundType.WOOD);
+            "bamboo_blinds", MapColor.WOOD, BlockSound.WOOD);
 
     //? if >=1.21.11 {
     public static final DeferredBlock<Blinds> PALE_OAK_BLINDS = registerBlinds(
-            "pale_oak_blinds", MapColor.WOOD, SoundType.WOOD);
+            "pale_oak_blinds", MapColor.WOOD, BlockSound.WOOD);
     //?}
 
     //? if >=26.3 {
     public static final DeferredBlock<Blinds> POPLAR_BLINDS = registerBlinds(
-            "poplar_blinds", MapColor.WOOD, SoundType.WOOD);
+            "poplar_blinds", MapColor.WOOD, BlockSound.WOOD);
     //?}
 
     public static final DeferredBlock<Blinds> IRON_BLINDS = registerBlinds(
-            "iron_blinds", MapColor.METAL, SoundType.CHAIN, false);
+            "iron_blinds", MapColor.METAL, BlockSound.CHAIN, false);
 
     // picture frames
     public static final DeferredBlock<PictureFrame> SPRUCE_PICTURE_FRAME = registerPictureFrame(
-            "spruce_picture_frame", MapColor.WOOD, SoundType.WOOD);
+            "spruce_picture_frame", MapColor.WOOD, BlockSound.WOOD);
 
     public static final DeferredBlock<PictureFrame> DARK_OAK_PICTURE_FRAME = registerPictureFrame(
-            "dark_oak_picture_frame", MapColor.WOOD, SoundType.WOOD);
+            "dark_oak_picture_frame", MapColor.WOOD, BlockSound.WOOD);
 
     public static final DeferredBlock<PictureFrame> CRIMSON_PICTURE_FRAME = registerPictureFrame(
-            "crimson_picture_frame", MapColor.WOOD, SoundType.WOOD, false);
+            "crimson_picture_frame", MapColor.WOOD, BlockSound.WOOD, false);
 
     public static final DeferredBlock<PictureFrame> CHERRY_PICTURE_FRAME = registerPictureFrame(
-            "cherry_picture_frame", MapColor.WOOD, SoundType.WOOD);
+            "cherry_picture_frame", MapColor.WOOD, BlockSound.WOOD);
 
     public static final DeferredBlock<PictureFrame> ACACIA_PICTURE_FRAME = registerPictureFrame(
-            "acacia_picture_frame", MapColor.WOOD, SoundType.WOOD);
+            "acacia_picture_frame", MapColor.WOOD, BlockSound.WOOD);
 
     public static final DeferredBlock<PictureFrame> JUNGLE_PICTURE_FRAME = registerPictureFrame(
-            "jungle_picture_frame", MapColor.WOOD, SoundType.WOOD);
+            "jungle_picture_frame", MapColor.WOOD, BlockSound.WOOD);
 
     public static final DeferredBlock<PictureFrame> OAK_PICTURE_FRAME = registerPictureFrame(
-            "oak_picture_frame", MapColor.WOOD, SoundType.WOOD);
+            "oak_picture_frame", MapColor.WOOD, BlockSound.WOOD);
 
     public static final DeferredBlock<PictureFrame> BIRCH_PICTURE_FRAME = registerPictureFrame(
-            "birch_picture_frame", MapColor.WOOD, SoundType.WOOD);
+            "birch_picture_frame", MapColor.WOOD, BlockSound.WOOD);
 
     public static final DeferredBlock<PictureFrame> WARPED_PICTURE_FRAME = registerPictureFrame(
-            "warped_picture_frame", MapColor.WOOD, SoundType.WOOD, false);
+            "warped_picture_frame", MapColor.WOOD, BlockSound.WOOD, false);
 
     public static final DeferredBlock<PictureFrame> MANGROVE_PICTURE_FRAME = registerPictureFrame(
-            "mangrove_picture_frame", MapColor.WOOD, SoundType.WOOD);
+            "mangrove_picture_frame", MapColor.WOOD, BlockSound.WOOD);
 
     public static final DeferredBlock<PictureFrame> QUARTZ_PICTURE_FRAME = registerPictureFrame(
-            "quartz_picture_frame", MapColor.QUARTZ, SoundType.STONE);
+            "quartz_picture_frame", MapColor.QUARTZ, BlockSound.STONE);
 
     public static final DeferredBlock<PictureFrame> BAMBOO_PICTURE_FRAME = registerPictureFrame(
-            "bamboo_picture_frame", MapColor.WOOD, SoundType.WOOD);
+            "bamboo_picture_frame", MapColor.WOOD, BlockSound.WOOD);
 
     //? if >=1.21.11 {
     public static final DeferredBlock<PictureFrame> PALE_OAK_PICTURE_FRAME = registerPictureFrame(
-            "pale_oak_picture_frame", MapColor.WOOD, SoundType.WOOD);
+            "pale_oak_picture_frame", MapColor.WOOD, BlockSound.WOOD);
     //?}
 
     //? if >=26.3 {
     public static final DeferredBlock<PictureFrame> POPLAR_PICTURE_FRAME = registerPictureFrame(
-            "poplar_picture_frame", MapColor.WOOD, SoundType.WOOD);
+            "poplar_picture_frame", MapColor.WOOD, BlockSound.WOOD);
     //?}
 
     // workbench
@@ -655,7 +656,7 @@ public class BlockInit {
 
     private static DeferredBlock<LampCandelabra> registerLampCandelabra(String name) {
         return register(name, LampCandelabra::new, () -> BlockBehaviour.Properties.of().mapColor(MapColor.METAL).noOcclusion()
-                .strength(0.2f, 0.2f).sound(SoundType.LANTERN).lightLevel((state) -> {
+                .strength(0.2f, 0.2f).sound(BlockSound.LANTERN.vanilla()).lightLevel((state) -> {
                     if (state.getValue(LampCandelabra.ON)) {
                         return 14;
                     } else {
@@ -671,33 +672,33 @@ public class BlockInit {
     private static DeferredBlock<Trellis> registerTrellis(String name, boolean flammable) {
         return register(name, properties -> new Trellis(properties, flammable),
                 () -> BlockBehaviour.Properties.of().mapColor(MapColor.WOOD)
-                .strength(0.3F, 0.3F).sound(SoundType.BAMBOO).noOcclusion());
+                .strength(0.3F, 0.3F).sound(BlockSound.BAMBOO.vanilla()).noOcclusion());
     }
 
-    private static DeferredBlock<PictureFrame> registerPictureFrame(String name, MapColor color, SoundType type) {
+    private static DeferredBlock<PictureFrame> registerPictureFrame(String name, MapColor color, BlockSound type) {
         return registerPictureFrame(name, color, type, true);
     }
 
-    private static DeferredBlock<PictureFrame> registerPictureFrame(String name, MapColor color, SoundType type, boolean flammable) {
+    private static DeferredBlock<PictureFrame> registerPictureFrame(String name, MapColor color, BlockSound type, boolean flammable) {
         return register(name, properties -> new PictureFrame(properties, flammable),
                 () -> BlockBehaviour.Properties.of().mapColor(color).noOcclusion()
                 //? if >=26.3 {
-                .strength(0.1f, 0.1f).sound(type).noOcclusion().pushReaction(PushReaction.POPPED));
+                .strength(0.1f, 0.1f).sound(type.vanilla()).noOcclusion().pushReaction(PushReaction.POPPED));
                 //?} else if >=1.21.11 {
-                //.strength(0.1f, 0.1f).sound(type).noOcclusion().pushReaction(PushReaction.DESTROY));
+                //.strength(0.1f, 0.1f).sound(type.vanilla()).noOcclusion().pushReaction(PushReaction.DESTROY));
                 //?} else {
-                //.strength(0.1f, 0.1f).sound(type).noOcclusion());
+                //.strength(0.1f, 0.1f).sound(type.vanilla()).noOcclusion());
                 //?}
     }
 
-    private static DeferredBlock<Blinds> registerBlinds(String name, MapColor color, SoundType type) {
+    private static DeferredBlock<Blinds> registerBlinds(String name, MapColor color, BlockSound type) {
         return registerBlinds(name, color, type, true);
     }
 
-    private static DeferredBlock<Blinds> registerBlinds(String name, MapColor color, SoundType type, boolean flammable) {
+    private static DeferredBlock<Blinds> registerBlinds(String name, MapColor color, BlockSound type, boolean flammable) {
         return register(name, properties -> new Blinds(properties, flammable),
                 () -> BlockBehaviour.Properties.of().mapColor(color).noOcclusion()
-                .strength(0.4f, 0.4f).sound(type));
+                .strength(0.4f, 0.4f).sound(type.vanilla()));
     }
 }
 *///?}

@@ -1,7 +1,8 @@
 package io.github.suel_ki.beautify.common.block;
 
-import io.github.suel_ki.beautify.client.tooltip.LegacyTooltips;
-
+//? if <1.21.11 {
+//import io.github.suel_ki.beautify.client.tooltip.LegacyTooltips;
+//?}
 
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
@@ -37,13 +38,10 @@ import java.util.Arrays;
 import java.util.List;
 
 //? if >=1.21.11 {
-import com.mojang.serialization.Codec;
 import io.github.suel_ki.beautify.client.tooltip.TooltipLore;
 import io.github.suel_ki.beautify.common.tooltip.BlockTooltip;
 import io.github.suel_ki.beautify.core.init.ComponentInit;
 import net.minecraft.core.component.DataComponentType;
-import net.minecraft.network.RegistryFriendlyByteBuf;
-import net.minecraft.network.codec.StreamCodec;
 import net.minecraft.world.level.redstone.Orientation;
 import org.jetbrains.annotations.Nullable;
 //?}
@@ -69,7 +67,6 @@ public class HangingPot extends LanternBlock implements BlockTooltip {
 			Items.TWISTING_VINES, Items.WITHER_ROSE, Items.GLOW_BERRIES, Items.SWEET_BERRIES, Items.SHORT_GRASS, Items.FERN);
 			//? if <1.21.1
 			//Items.TWISTING_VINES, Items.WITHER_ROSE, Items.GLOW_BERRIES, Items.SWEET_BERRIES, Items.GRASS, Items.FERN);
-
 
 	// POTFLOWER indicates which index of the flowers List below is active
 	public static final IntegerProperty POTFLOWER = IntegerProperty.create("potflower", 0, VALID_FLOWERS.size() - 1);

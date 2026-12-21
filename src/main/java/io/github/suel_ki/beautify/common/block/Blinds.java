@@ -1,15 +1,16 @@
 package io.github.suel_ki.beautify.common.block;
 
-import io.github.suel_ki.beautify.client.tooltip.LegacyTooltips;
-
+//? if <1.21.11 {
+//import io.github.suel_ki.beautify.client.tooltip.LegacyTooltips;
+//import net.minecraft.network.chat.Component;
+//import java.util.List;
+//?}
 
 import com.google.common.collect.ImmutableMap;
-import io.github.suel_ki.beautify.Beautify;
 import io.github.suel_ki.beautify.core.init.SoundInit;
 import io.github.suel_ki.beautify.util.BeautifyConfig;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
-import net.minecraft.network.chat.Component;
 import net.minecraft.sounds.SoundSource;
 import net.minecraft.world.InteractionResult;
 import net.minecraft.world.entity.player.Player;
@@ -40,17 +41,13 @@ import net.minecraft.world.phys.shapes.VoxelShape;
 import net.minecraft.world.InteractionHand;
 import net.minecraft.world.item.ItemStack;
 
-import java.util.List;
 import java.util.Map;
 
 //? if >=1.21.11 {
-import com.mojang.serialization.Codec;
 import io.github.suel_ki.beautify.client.tooltip.TooltipLore;
 import io.github.suel_ki.beautify.common.tooltip.BlockTooltip;
 import io.github.suel_ki.beautify.core.init.ComponentInit;
 import net.minecraft.core.component.DataComponentType;
-import net.minecraft.network.RegistryFriendlyByteBuf;
-import net.minecraft.network.codec.StreamCodec;
 import net.minecraft.server.level.ServerLevel;
 //?}
 
@@ -188,7 +185,6 @@ public class Blinds extends HorizontalDirectionalBlock implements BlockTooltip, 
 		return super.updateShape(state, direction, neighborState, level, pos, neighborPos);
 	}
 	*///?}
-
 
 	// INTERACTION
 	// changes blockstates:

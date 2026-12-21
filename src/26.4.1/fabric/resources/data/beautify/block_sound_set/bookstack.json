@@ -1,0 +1,7 @@
+{
+  "break_sound": "beautify:block.bookstack_break",
+  "fall_sound": "beautify:block.bookstack_fall",
+  "hit_sound": "beautify:block.bookstack_hit",
+  "place_sound": "beautify:block.bookstack_place",
+  "step_sound": "beautify:block.bookstack_step"
+}

@@ -1,10 +1,13 @@
 package io.github.suel_ki.beautify.common.block;
 
-import io.github.suel_ki.beautify.client.tooltip.LegacyTooltips;
-
+//? if <1.21.11 {
+//import io.github.suel_ki.beautify.client.tooltip.LegacyTooltips;
+//import net.minecraft.network.chat.Component;
+//import net.minecraft.world.level.LevelAccessor;
+//import java.util.List;
+//?}
 
 import com.google.common.collect.ImmutableMap;
-import com.mojang.serialization.Codec;
 //? if <26.3 {
 //import com.mojang.serialization.MapCodec;
 //?}
@@ -29,17 +32,13 @@ import net.minecraft.core.Direction;
 import net.minecraft.core.component.DataComponentType;
 //?}
 //? if >=1.21.11 {
-import net.minecraft.network.RegistryFriendlyByteBuf;
 //?}
-import net.minecraft.network.chat.Component;
 //? if >=1.21.11 {
-import net.minecraft.network.codec.StreamCodec;
 //?}
 import net.minecraft.world.item.context.BlockPlaceContext;
 import net.minecraft.world.level.BlockGetter;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.util.RandomSource;
-import net.minecraft.world.level.LevelAccessor;
 import net.minecraft.world.level.LevelReader;
 import net.minecraft.world.level.block.HorizontalDirectionalBlock;
 import net.minecraft.world.level.block.SimpleWaterloggedBlock;
@@ -56,7 +55,6 @@ import net.minecraft.world.phys.shapes.CollisionContext;
 import net.minecraft.world.phys.shapes.Shapes;
 import net.minecraft.world.phys.shapes.VoxelShape;
 
-import java.util.List;
 import java.util.Map;
 
 //? if <1.21.11 {
