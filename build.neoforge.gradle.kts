@@ -3,13 +3,6 @@ plugins {
 	id("net.neoforged.moddev")
 }
 
-stonecutter {
-	replacements.string(current.parsed >= "1.21.11") {
-		replace("ResourceLocation", "Identifier")
-		replace("location()", "identifier()")
-	}
-}
-
 platform {
 	loader = "neoforge"
 	dependencies {
@@ -60,8 +53,9 @@ neoForge {
 repositories {
 	mavenCentral()
 	strictMaven("https://api.modrinth.com/maven", "maven.modrinth") { name = "Modrinth" }
+	strictMaven("https://maven.shedaniel.me/", "me.shedaniel.cloth") { name = "Shedaniel" }
+	maven("https://maven.blamejared.com") { name = "BlameJared" }
 }
-
 
 tasks.named("createMinecraftArtifacts") {
 	dependsOn(tasks.named("stonecutterGenerate"))
@@ -73,11 +67,6 @@ val familySrc = rootProject.file("src/${if (sc.current.version.startsWith("26"))
 if (familySrc.exists()) sourceSets["main"].java.srcDir(familySrc)
 sourceSets["main"].java.srcDir(verSrc.resolve("java"))
 sourceSets["main"].resources.srcDir(verSrc.resolve("resources"))
-
-repositories {
-	maven("https://maven.shedaniel.me/") { name = "Shedaniel" }
-	maven("https://maven.blamejared.com") { name = "BlameJared" }
-}
 
 dependencies {
 	compileOnly("maven.modrinth:jade:${prop("deps.jade")}+neoforge")

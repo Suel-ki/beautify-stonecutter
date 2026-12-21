@@ -93,6 +93,7 @@ abstract class ModPlatformPlugin @Inject constructor() : Plugin<Project> {
 
 		listOf("java", "idea").forEach { apply(plugin = it) }
 		restrictKikugieRepositories()
+		ctx.stonecutter.configureReplacements(ctx)
 		ctx.extension.requiredJava.set(ctx.javaVersion)
 
 		if (ctx.loader.isFabricLike) {

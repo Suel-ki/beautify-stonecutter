@@ -8,17 +8,6 @@ plugins {
 	id("dev.kikugie.loom-back-compat")
 }
 
-
-stonecutter {
-	replacements.string(current.parsed >= "1.21.11") {
-		replace("ResourceLocation", "Identifier")
-		replace("location()", "identifier()")
-	}
-	replacements.string(current.parsed >= "26.1.2") {
-		replace("FabricDataOutput", "FabricPackOutput")
-	}
-}
-
 platform {
 	loader = "fabric"
 	dependencies {
@@ -115,6 +104,9 @@ repositories {
 	mavenCentral()
 	strictMaven("https://maven.terraformersmc.com/", "com.terraformersmc") { name = "TerraformersMC" }
 	strictMaven("https://api.modrinth.com/maven", "maven.modrinth") { name = "Modrinth" }
+	maven("https://maven.shedaniel.me/") { name = "Shedaniel" }
+	maven("https://cursemaven.com") { name = "CurseMaven" }
+	maven("https://maven.blamejared.com") { name = "BlameJared" }
 }
 
 configurations.all {
@@ -138,23 +130,6 @@ dependencies {
 		modLocalRuntime("me.shedaniel.cloth:cloth-config-fabric:${prop("deps.cloth-config")}")
 	}
 	modLocalRuntime("com.terraformersmc:modmenu:${prop("deps.modmenu")}")
-}
-
-val verSrc = rootProject.file("src/${sc.current.version}/fabric")
-sourceSets["main"].java.srcDir(rootProject.file("src/fabric/java"))
-val familySrc = rootProject.file("src/${if (sc.current.version.startsWith("26")) "26.x" else "1.21.x"}/fabric/java")
-if (familySrc.exists()) sourceSets["main"].java.srcDir(familySrc)
-sourceSets["main"].java.srcDir(verSrc.resolve("java"))
-sourceSets["main"].resources.srcDir(verSrc.resolve("resources"))
-
-
-repositories {
-	maven("https://maven.shedaniel.me/") { name = "Shedaniel" }
-	maven("https://cursemaven.com") { name = "CurseMaven" }
-	maven("https://maven.blamejared.com") { name = "BlameJared" }
-}
-
-dependencies {
 	if (hasProperty("deps.jade-curse")) {
 		modCompileOnly("curse.maven:jade-324717:${prop("deps.jade-curse")}")
 		modLocalRuntime("curse.maven:jade-324717:${prop("deps.jade-curse")}")
@@ -167,12 +142,7 @@ dependencies {
 	if (hasProperty("deps.mezz-config")) {
 		modLocalRuntime("net.mezzdev.config:mezz_config-${prop("deps.minecraft")}-fabric:${prop("deps.mezz-config")}")
 	}
-}
-
-dependencies {
 	modCompileOnly("com.terraformersmc:modmenu:${prop("deps.modmenu")}")
-}
-dependencies {
 	if (hasProperty("deps.every-compat")) {
 		modCompileOnly("maven.modrinth:every-compat:${prop("deps.every-compat")}")
 	}
@@ -180,6 +150,13 @@ dependencies {
 		modCompileOnly("maven.modrinth:moonlight:${prop("deps.moonlight")}")
 	}
 }
+
+val verSrc = rootProject.file("src/${sc.current.version}/fabric")
+sourceSets["main"].java.srcDir(rootProject.file("src/fabric/java"))
+val familySrc = rootProject.file("src/${if (sc.current.version.startsWith("26")) "26.x" else "1.21.x"}/fabric/java")
+if (familySrc.exists()) sourceSets["main"].java.srcDir(familySrc)
+sourceSets["main"].java.srcDir(verSrc.resolve("java"))
+sourceSets["main"].resources.srcDir(verSrc.resolve("resources"))
 
 tasks.processResources {
 	if (sc.current.version == "1.20.1") {
