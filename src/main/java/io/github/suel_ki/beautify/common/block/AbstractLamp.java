@@ -1,8 +1,12 @@
 package io.github.suel_ki.beautify.common.block;
 
-import io.github.suel_ki.beautify.client.tooltip.LegacyTooltips;
+//? if <1.21.11 {
+//import io.github.suel_ki.beautify.client.tooltip.LegacyTooltips;
+//import net.minecraft.network.chat.Component;
+//import java.util.List;
+//?}
+
 import net.minecraft.core.BlockPos;
-import net.minecraft.network.chat.Component;
 import net.minecraft.sounds.SoundEvents;
 import net.minecraft.sounds.SoundSource;
 import net.minecraft.world.InteractionResult;
@@ -19,8 +23,6 @@ import net.minecraft.world.level.block.state.properties.BooleanProperty;
 import net.minecraft.world.phys.BlockHitResult;
 import net.minecraft.world.phys.shapes.CollisionContext;
 import net.minecraft.world.phys.shapes.VoxelShape;
-
-import java.util.List;
 
 //? if >=1.21.11 {
 import io.github.suel_ki.beautify.client.tooltip.TooltipLore;

@@ -1,16 +1,16 @@
 package io.github.suel_ki.beautify.common.block;
 
-import io.github.suel_ki.beautify.client.tooltip.LegacyTooltips;
-
+//? if <1.21.11 {
+//import io.github.suel_ki.beautify.client.tooltip.LegacyTooltips;
+//import net.minecraft.network.chat.Component;
+//import java.util.List;
+//?}
 
 //? if >=1.21.11 {
-import com.mojang.serialization.Codec;
 import io.github.suel_ki.beautify.client.tooltip.TooltipLore;
 import io.github.suel_ki.beautify.common.tooltip.BlockTooltip;
 import io.github.suel_ki.beautify.core.init.ComponentInit;
 import net.minecraft.core.component.DataComponentType;
-import net.minecraft.network.RegistryFriendlyByteBuf;
-import net.minecraft.network.codec.StreamCodec;
 //?} else {
 /*import net.minecraft.ChatFormatting;
 import net.minecraft.world.item.Item;
@@ -21,10 +21,7 @@ import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.material.PushReaction;
 *///?}
 import net.minecraft.core.Direction;
-import net.minecraft.network.chat.Component;
 import net.minecraft.world.level.block.ChainBlock;
-
-import java.util.List;
 
 //? if >=1.21.11 {
 public class Rope extends ChainBlock implements BlockTooltip {
