@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": "candelabras",
+  "ingredients": [
+    "beautify:lamp_candelabra",
+    "minecraft:black_dye",
+    "minecraft:black_dye",
+    "minecraft:black_dye"
+  ],
+  "result": {
+    "id": "beautify:lamp_candelabra_black"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "group": "candelabras",
+  "ingredients": [
+    "beautify:lamp_candelabra",
+    "minecraft:orange_dye",
+    "minecraft:orange_dye",
+    "minecraft:orange_dye"
+  ],
+  "result": {
+    "id": "beautify:lamp_candelabra_orange"
+  }
+}
